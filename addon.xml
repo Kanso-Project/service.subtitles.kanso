@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="service.subtitles.kanso" version="1.0.0" name="Kanso Subtitles" provider-name="Kanso Project">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.subtitle.module" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Kanso Multi-Provider Subtitle Service (VideoOSD)</summary>
+    <description lang="en_GB">Integrates Kanso's built-in 8-provider anime subtitle engine directly into Kodi's native player Subtitle OSD (DialogSubtitles).</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <source>https://github.com/Kanso-Project/service.subtitles.kanso</source>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+      <clearlogo>logo.png</clearlogo>
+      <poster>poster.png</poster>
+    </assets>
+  </extension>
+</addon>
