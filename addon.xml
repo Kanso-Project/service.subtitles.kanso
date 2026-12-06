@@ -9,6 +9,7 @@
     <description lang="en_GB">Integrates Kanso's built-in 8-provider anime subtitle engine directly into Kodi's native player Subtitle OSD (DialogSubtitles).</description>
     <platform>all</platform>
     <license>GPL-3.0-or-later</license>
+    <website>https://kanso-project.github.io/</website>
     <source>https://github.com/Kanso-Project/service.subtitles.kanso</source>
     <assets>
       <icon>icon.png</icon>
