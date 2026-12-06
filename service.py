@@ -3,7 +3,7 @@
 service.subtitles.kanso/service.py - Kodi xbmc.subtitle.module Integration
 ================================================================================
 Bridges Kodi's native OSD "Subtitle settings > Download subtitle" dialog
-(Window 10153 / DialogSubtitles.xml) directly into Kanso-RPDev's built-in
+(Window 10153 / DialogSubtitles.xml) directly into Kanso's built-in
 multi-provider subtitle engine and service.subtitles.kanso settings.
 
 Supports:
