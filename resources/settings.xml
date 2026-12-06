@@ -111,7 +111,7 @@
                         <close>true</close>
                     </control>
                 </setting>
-                <setting id="open_otaku_settings" type="action" label="30002" help="30003">
+                <setting id="open_kanso_settings" type="action" label="30002" help="30003">
                     <level>0</level>
                     <data>RunPlugin(plugin://plugin.video.kanso/open_subtitle_settings)</data>
                     <control type="button" format="action">
